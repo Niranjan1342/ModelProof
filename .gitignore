@@ -1,0 +1,35 @@
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Hardhat
+artifacts/
+cache/
+
+# Databases & Storage
+*.db
+*.sqlite
+*.sqlite3
+storage/models/*.joblib
+!storage/models/.gitkeep
+storage/reports/*.pdf
+!storage/reports/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
