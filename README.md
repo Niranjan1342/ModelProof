@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ModelProof — Blockchain-Based AI Model Integrity and Prediction Auditing System
 
 **Final-Year Computer Engineering Capstone Project & Technical Demonstration**
@@ -196,3 +197,6 @@ Follow this simple flow for an evaluation presentation:
 
 Developed for Final-Year Computer Engineering Project demonstration.
 Licensed under the [MIT License](LICENSE).
+=======
+# ModelProof
+>>>>>>> fb036d56e246b3f8b51e72a0f46221c9fd3578d2
